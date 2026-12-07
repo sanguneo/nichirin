@@ -1,0 +1,7 @@
+nichirin
+Copyright (c) 2026 Sangkwon Nah
+
+The windows/ (kanao) and macos/ (kamado) directories contain code derived from
+kakaocli (https://github.com/silver-flight-group/kakaocli) by Silver Flight
+Group, LLC. Those directories carry their own MIT LICENSE files with the
+original copyright notices, which continue to apply to that code.
